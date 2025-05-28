@@ -1,15 +1,27 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     outline: none;
     font-family: "Roboto", sans-serif;
 }
-body{
+
+body {
     background-color: #000000;
 }
-.img-logo{
+
+.img-logo {
     width: 30vw;
     display: block;
     margin: 3% auto 5%;
+}
+
+h1 {
+    width: 300px;
+    display: block;
+    margin: 0 auto;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 32px;
 }
