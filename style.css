@@ -26,8 +26,9 @@ h1 {
     line-height: 32px;
     text-align: center;
 }
-label{
-       width: 300px;
+
+label {
+    width: 300px;
     display: inline-block;
     margin: 0 auto;
     color: #ffffff;
