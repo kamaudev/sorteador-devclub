@@ -12,6 +12,4 @@ function chooseNumber() {
 
 }
 
-
-
 drawButton.addEventListener("click", chooseNumber)
