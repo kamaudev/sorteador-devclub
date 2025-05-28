@@ -26,14 +26,31 @@ h1 {
     line-height: 32px;
     text-align: center;
 }
+.container-box{
+    display: flex;
+    flex-direction: column;
+}
 
 label {
-    width: 300px;
-    display: inline-block;
+    width: 20%;
     margin: 0 auto;
     color: #ffffff;
     font-size: 25px;
     font-weight: 400;
     line-height: 25px;
     text-align: center;
+}
+
+input {
+    width: 20vw;
+    background: rgba(255, 255, 255, 0.25);
+    overflow: hidden;
+    border-radius: 14px;
+    outline: 1px rgba(255, 255, 255, 0.20) solid;
+    outline-offset: -1px;
+    color: white;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 40px;
+
 }
