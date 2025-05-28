@@ -41,6 +41,15 @@ label {
     line-height: 25px;
     text-align: center;
 }
+p{
+     width: 20%;
+    margin: 0 auto 1%;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 25px;
+    text-align: center;
+}
 
 input {
     width: 20%;
