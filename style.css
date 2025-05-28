@@ -26,7 +26,8 @@ h1 {
     line-height: 32px;
     text-align: center;
 }
-.container-box{
+
+.container-box {
     display: flex;
     flex-direction: column;
 }
@@ -42,15 +43,16 @@ label {
 }
 
 input {
-    width: 20vw;
+    width: 20%;
     background: rgba(255, 255, 255, 0.25);
     overflow: hidden;
     border-radius: 14px;
     outline: 1px rgba(255, 255, 255, 0.20) solid;
     outline-offset: -1px;
     color: white;
-    font-size: 40px;
+    font-size: 30px;
     font-weight: 500;
-    line-height: 40px;
-
+    line-height: 30px;
+    display: block;
+    margin: 0 auto 5%;
 }
