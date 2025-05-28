@@ -75,3 +75,10 @@ input::placeholder {
     margin: 1% auto;
     cursor: pointer;
 }
+.draw-button:hover{
+    opacity: .8;
+    font-size: 32px;
+}
+.draw-button:active{
+    opacity: .6;
+}
