@@ -57,6 +57,21 @@ input {
     margin: 0 auto 5%;
 
 }
-input::placeholder{
+
+input::placeholder {
     text-align: center;
+}
+
+.draw-button {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    height: 72px;
+    width: 20%;
+    background: #AEC346;
+    box-shadow: 0px 18px 40px rgba(174, 195, 70, 0.35);
+    border-radius: 30px;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
 }
