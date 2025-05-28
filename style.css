@@ -8,3 +8,8 @@
 body{
     background-color: #000000;
 }
+.img-logo{
+    width: 30vw;
+    display: block;
+    margin: 3% auto 5%;
+}
