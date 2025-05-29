@@ -7,10 +7,16 @@ function chooseNumber() {
     const max = Math.floor(document.querySelector("#max-number").value)
     const textResult = document.querySelector("p")
 
-    const result = Math.floor(Math.random() * (max - min + 1)) + min;
-    textResult.innerHTML = "Resultado:" + result
+    if (min >= max) {
+        alert("O número mínimo deve ser MENOR que o máximo.")
+        return
+    } else {
+        const result = Math.floor(Math.random() * (max - min + 1)) + min;
+        textResult.innerHTML = "Resultado:" + result
 
-    alert(result)
+        alert(result)
+    }
+
 
 }
 
